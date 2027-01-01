@@ -11,7 +11,7 @@ I'm a Computer Science graduate, focused on building web applications that solve
 - **Testing:** Postman
 
 ## 📌 Featured Project
-**[Virtual Geology Museum](https://github.com/Mailor03/museo_virtual_geologia)** — A full-stack application with React, Node.js, Express, Prisma and PostgreSQL. Built as my graduation project, covering authentication, content management and a public-facing exhibit interface.
+**[Virtual Geology Museum](https://github.com/Mailor03/museo_virtual_geologia)** — A full-stack application with React, Node.js, Express, Prisma and PostgreSQL. Built as my graduation project, covering authentication, content management and a public-facing exhibit interface. *(Repository coming soon.)*
 
 ## 📫 Let's Connect
 - Email: [msotolongoestrada@gmail.com]
