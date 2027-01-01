@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Mailor03 👋
 
-<!--
-**Mailor03/Mailor03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Developer | React, Node.js, TypeScript, PostgreSQL**
 
-Here are some ideas to get you started:
+I'm a Computer Science graduate, focused on building web applications that solve real problems. I work with React + Vite on the frontend, Node.js/Express on the backend, and Prisma + PostgreSQL for data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Tech Stack
+- **Frontend:** React, Vite, JavaScript/TypeScript
+- **Backend:** Node.js, Express
+- **Database:** PostgreSQL, Prisma ORM
+- **Testing:** Postman
+
+## 📌 Featured Project
+**[Virtual Geology Museum](https://github.com/Mailor03/museo_virtual_geologia)** — A full-stack application with React, Node.js, Express, Prisma and PostgreSQL. Built as my graduation project, covering authentication, content management and a public-facing exhibit interface.
+
+## 📫 Let's Connect
+- GitHub: [github.com/Mailor03](https://github.com/Mailor03)
+- Email: [msotolongoestrada@gmail.com]
+- Available for: Freelance projects, remote junior/mid-level roles
+- Payment: USDT (TRC-20 / Polygon)
